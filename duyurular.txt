@@ -1,0 +1,4 @@
+22 Aralık: Linux ve Shell Scripting Atölyesi, M5 Blok 102
+25 Aralık: Git ve GitHub Uygulamalı Çalıştayı, Çevrimiçi
+29 Aralık: Web Sunucuları ve Ağ Temelleri Semineri, Konferans Salonu
+2 Ocak: Dönem Sonu Değerlendirme Buluşması, Mühendislik Kantini
